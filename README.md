@@ -121,7 +121,8 @@ Permissioned enterprise supply chain system across 6 organizational nodes with e
 ## 💼 Experience
 
 ```
-Senior Blockchain Developer — Team Lead          Alpharive Tech Pvt Ltd       2025 – Present
+Senior Blockchain Developer                      kooz Advisors and technologies pvt Ltd  2026 - present 
+Senior Blockchain Developer — Team Lead          Alpharive Tech Pvt Ltd       2025 – 2026
 Blockchain Developer                             Clarisco Solutions            2021 – 2025
 ```
 
